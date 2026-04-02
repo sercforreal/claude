@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>URL Shortener</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>URL Shortener</h1>
+
+    <div class="url-box">
+      <label for="original-url">Current URL</label>
+      <input id="original-url" type="text" readonly placeholder="Loading…" />
+    </div>
+
+    <button id="shorten-btn">Shorten</button>
+
+    <div id="result-box" class="url-box hidden">
+      <label for="short-url">Shortened URL</label>
+      <div class="copy-row">
+        <input id="short-url" type="text" readonly />
+        <button id="copy-btn" title="Copy to clipboard">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
